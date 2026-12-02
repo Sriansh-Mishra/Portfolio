@@ -1,0 +1,1178 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sriansh Mishra | Civil Engineering & AI/ML Portfolio</title>
+  
+  <!-- Google Fonts: Plus Jakarta Sans & Outfit for modern aesthetic balance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            display: ['"Outfit"', 'sans-serif'],
+          },
+          colors: {
+            calm: {
+              950: '#070b14',
+              900: '#0c1322',
+              850: '#111c30',
+              800: '#162238',
+              750: '#1d2c47', 
+              700: '#2a3b5c',
+              600: '#40567e',
+              300: '#94a3b8',
+              200: '#cbd5e1',
+              100: '#e2e8f0',
+              50: '#f8fafc',
+            },
+            sage: {
+              300: '#6ee7b7',
+              400: '#34d399',
+              500: '#10b981',
+              light: '#f0fdf4',
+            },
+            mist: {
+              300: '#7dd3fc',
+              400: '#38bdf8',
+              500: '#0ea5e9',
+            },
+            accent: {
+              cyan: '#5eead4',
+              amber: '#fcd34d',
+              indigo: '#a5b4fc',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Calming atmospheric ambient background */
+    body {
+      background-color: #0c1322;
+      color: #f1f5f9;
+      background-image: 
+        radial-gradient(ellipse 80% 50% at 50% -10%, rgba(56, 189, 248, 0.12), transparent 70%),
+        radial-gradient(circle 600px at 0% 40%, rgba(52, 211, 153, 0.08), transparent 70%),
+        radial-gradient(circle 700px at 100% 70%, rgba(129, 140, 248, 0.07), transparent 65%),
+        radial-gradient(ellipse 90% 40% at 50% 100%, rgba(14, 165, 233, 0.06), transparent);
+      background-attachment: fixed;
+    }
+
+    .glass-card {
+      background: rgba(22, 34, 56, 0.72);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(148, 163, 184, 0.12);
+      transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .glass-card:hover {
+      background: rgba(26, 41, 68, 0.85);
+      border-color: rgba(94, 234, 212, 0.3);
+      box-shadow: 0 16px 36px -12px rgba(12, 19, 34, 0.6), 0 0 20px -3px rgba(94, 234, 212, 0.1);
+      transform: translateY(-3px);
+    }
+
+    .glow-dot {
+      box-shadow: 0 0 14px rgba(52, 211, 153, 0.85);
+    }
+
+    /* Custom Calming Scrollbar */
+    ::-webkit-scrollbar {
+      width: 7px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0c1322;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #2a3b5c;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #34d399;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased text-calm-100 flex flex-col min-h-screen selection:bg-sage-400 selection:text-calm-950">
+
+  <!-- ================= TOP NAVIGATION BAR ================= -->
+  <header class="sticky top-0 z-50 w-full backdrop-blur-md bg-calm-900/85 border-b border-calm-700/50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <!-- Logo / Name with Mini Avatar -->
+      <a href="#hero" class="flex items-center space-x-3 group">
+        <div class="relative w-10 h-10 rounded-full overflow-hidden border-2 border-sage-400/80 shadow-md group-hover:scale-105 transition-transform flex-shrink-0 bg-calm-800">
+          <img 
+            src="WhatsApp Image 2026-11-02 at 8.11.45 PM.jpeg" 
+            alt="Sriansh Mishra" 
+            class="user-avatar-img w-full h-full object-cover object-top"
+            onerror="this.onerror=null; this.src='profile.jpg';"
+          />
+        </div>
+        <div>
+          <span class="font-display font-bold text-lg tracking-tight text-white block group-hover:text-sage-300 transition-colors">Sriansh Mishra</span>
+          <span class="text-xs text-calm-300 font-mono tracking-wider">Civil Engg + AI/ML</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden md:flex items-center space-x-1 lg:space-x-2 text-sm font-medium text-calm-200">
+        <a href="#about" class="px-3 py-2 rounded-lg hover:text-white hover:bg-calm-800/70 transition">About</a>
+        <a href="#aspirations" class="px-3 py-2 rounded-lg hover:text-white hover:bg-calm-800/70 transition text-sage-300">Career Trajectory</a>
+        <a href="#skills" class="px-3 py-2 rounded-lg hover:text-white hover:bg-calm-800/70 transition">Skills Matrix</a>
+        <a href="#projects" class="px-3 py-2 rounded-lg hover:text-white hover:bg-calm-800/70 transition">Academic Works</a>
+        <a href="#roadmap" class="px-3 py-2 rounded-lg hover:text-white hover:bg-calm-800/70 transition">Future Goals</a>
+      </nav>
+
+      <!-- Action Button -->
+      <div class="hidden sm:flex items-center space-x-3">
+        <a href="#contact" class="px-4 py-2 rounded-xl text-xs font-semibold bg-sage-400/15 text-sage-300 border border-sage-400/30 hover:bg-sage-400 hover:text-calm-950 transition-all shadow-sm">
+          <i class="fa-solid fa-paper-plane mr-1.5"></i> Get in Touch
+        </a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-toggle-btn" class="md:hidden text-calm-200 hover:text-white p-2 rounded-lg focus:outline-none" aria-label="Toggle Navigation">
+        <i class="fa-solid fa-bars text-xl"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-calm-900/95 backdrop-blur-md border-b border-calm-700/60 px-4 pt-2 pb-4 space-y-2">
+      <a href="#about" class="block px-3 py-2 rounded-md text-base hover:bg-calm-800 mobile-link">About</a>
+      <a href="#aspirations" class="block px-3 py-2 rounded-md text-base text-sage-300 hover:bg-calm-800 mobile-link">Career Trajectory</a>
+      <a href="#skills" class="block px-3 py-2 rounded-md text-base hover:bg-calm-800 mobile-link">Skills Matrix</a>
+      <a href="#projects" class="block px-3 py-2 rounded-md text-base hover:bg-calm-800 mobile-link">Academic Works</a>
+      <a href="#roadmap" class="block px-3 py-2 rounded-md text-base hover:bg-calm-800 mobile-link">Future Goals</a>
+      <a href="#contact" class="block px-3 py-2 rounded-md text-base text-center bg-sage-400 text-calm-950 font-semibold mobile-link">Contact Sriansh</a>
+    </div>
+  </header>
+
+  <main class="flex-grow">
+    <!-- ================= HERO SECTION ================= -->
+    <section id="hero" class="relative pt-16 pb-20 md:pt-24 md:pb-28 overflow-hidden">
+      <!-- Architectural Building Backdrop with Calm Gradient Overlay -->
+      <div class="absolute inset-0 z-0 opacity-20 pointer-events-none mix-blend-luminosity overflow-hidden">
+        <img 
+          src="https://images.unsplash.com/photo-1541888946425-d0fbb186c5f7?auto=format&fit=crop&w=2000&q=80" 
+          alt="Modern Architectural Engineering Facade" 
+          class="w-full h-full object-cover object-center filter saturate-50 contrast-125"
+          onerror="this.src='https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2000&q=80'"
+        />
+        <div class="absolute inset-0 bg-gradient-to-b from-calm-900/60 via-calm-900/90 to-calm-900"></div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          
+          <!-- Left Hero Bio & Objectives -->
+          <div class="lg:col-span-7 space-y-6">
+            
+            <!-- Status Pill -->
+            <div class="inline-flex items-center space-x-2.5 px-3.5 py-1.5 rounded-full bg-calm-800/80 border border-sage-400/30 text-xs font-medium text-sage-300 backdrop-blur-md">
+              <span class="w-2 h-2 rounded-full bg-sage-400 glow-dot animate-pulse"></span>
+              <span>Available for Graduate Engineer Trainee (GET) & BIM Roles</span>
+            </div>
+
+            <!-- Name with Circular Profile Picture Badge -->
+            <div class="space-y-3">
+              <div class="flex items-center gap-4 flex-wrap">
+                <div class="relative w-16 h-16 sm:w-20 sm:h-20 rounded-full overflow-hidden border-2 border-sage-400 shadow-xl shadow-sage-500/20 flex-shrink-0 bg-calm-800 group">
+                  <img 
+                    src="WhatsApp Image 2026-11-02 at 8.11.45 PM.jpeg" 
+                    alt="Sriansh Mishra Profile" 
+                    class="user-avatar-img w-full h-full object-cover object-top group-hover:scale-110 transition duration-300"
+                    onerror="this.onerror=null; this.src='profile.jpg';"
+                  />
+                  <div class="absolute inset-0 ring-1 ring-inset ring-white/20 rounded-full pointer-events-none"></div>
+                </div>
+                <div>
+                  <h1 class="text-3xl sm:text-5xl lg:text-6xl font-display font-extrabold tracking-tight text-white leading-tight">
+                    Hi, I'm <span class="bg-gradient-to-r from-white via-mist-300 to-accent-cyan bg-clip-text text-transparent">Sriansh Mishra</span>
+                  </h1>
+                </div>
+              </div>
+
+              <p class="text-lg sm:text-xl font-medium text-calm-100 flex flex-wrap items-center gap-2">
+                <span>Civil Engineering Undergrad</span>
+                <span class="text-sage-400">•</span>
+                <span class="text-accent-cyan font-mono text-sm bg-accent-cyan/10 px-2.5 py-0.5 rounded-md border border-accent-cyan/20">Specialization in AI & Machine Learning</span>
+              </p>
+            </div>
+
+            <!-- Value Proposition for Career Report -->
+            <p class="text-calm-300 text-base sm:text-lg leading-relaxed max-w-2xl font-light">
+              Bridging classical civil infrastructure, sustainable construction methodologies, and intelligent computational BIM pipelines. Focused on transforming structural problem solving with data-driven accuracy and digital project twins.
+            </p>
+
+            <!-- Quick Pill Highlights -->
+            <div class="flex flex-wrap gap-2 text-xs font-mono text-calm-300">
+              <span class="px-3 py-1 rounded-lg bg-calm-800/80 border border-calm-700/60 flex items-center gap-1.5 shadow-sm">
+                <i class="fa-solid fa-location-dot text-sage-400"></i> Tatanagar, Jharkhand, India
+              </span>
+              <span class="px-3 py-1 rounded-lg bg-calm-800/80 border border-calm-700/60 flex items-center gap-1.5 shadow-sm">
+                <i class="fa-solid fa-graduation-cap text-mist-300"></i> B.Tech (Civil + AI/ML)
+              </span>
+              <span class="px-3 py-1 rounded-lg bg-calm-800/80 border border-calm-700/60 flex items-center gap-1.5 shadow-sm">
+                <i class="fa-solid fa-compass-drafting text-amber-300"></i> BIM & AutoCAD Workflow
+              </span>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="pt-4 flex flex-wrap gap-3 sm:gap-4 items-center">
+              <a href="#aspirations" class="px-6 py-3 rounded-xl bg-gradient-to-r from-sage-400 to-mist-400 hover:from-sage-300 hover:to-mist-300 text-calm-950 font-semibold text-sm transition-all transform hover:-translate-y-0.5 shadow-lg shadow-sage-500/15 flex items-center gap-2">
+                <span>Explore Career Trajectory</span>
+                <i class="fa-solid fa-arrow-down text-xs"></i>
+              </a>
+
+              <a href="#contact" class="px-6 py-3 rounded-xl bg-calm-800/80 hover:bg-calm-750 text-white font-medium text-sm border border-calm-700/80 transition-all flex items-center gap-2">
+                <i class="fa-solid fa-paper-plane text-xs text-sage-300"></i>
+                <span>Contact Details</span>
+              </a>
+            </div>
+
+          </div>
+
+          <!-- Right Profile Card with Portrait & Civil Architecture Visual -->
+          <div class="lg:col-span-5 space-y-6">
+            <div class="glass-card rounded-2xl p-5 sm:p-6 relative overflow-hidden border border-calm-700/70 shadow-2xl">
+              <div class="absolute -top-12 -right-12 w-44 h-44 bg-mist-400/10 rounded-full blur-3xl pointer-events-none"></div>
+
+              <!-- Portrait Frame + Architectural Sub-card -->
+              <div class="relative mb-4 group">
+                <div class="w-full h-80 sm:h-96 rounded-xl overflow-hidden border border-calm-600/50 bg-calm-950/70 relative">
+                  <!-- User's Uploaded Portrait -->
+                  <img 
+                    src="WhatsApp Image 2026-11-02 at 8.11.45 PM.jpeg" 
+                    alt="Sriansh Mishra Portrait" 
+                    id="profile-img"
+                    class="user-avatar-img w-full h-full object-cover object-top filter brightness-95 group-hover:scale-102 transition duration-500"
+                    onerror="this.onerror=null; this.src='profile.jpg';"
+                  />
+                  <!-- Gradient Vignette -->
+                  <div class="absolute inset-0 bg-gradient-to-t from-calm-950 via-calm-950/20 to-transparent"></div>
+                  
+                  <!-- Architectural Badge Overlay -->
+                  <div class="absolute bottom-3 left-3 right-3 p-3 rounded-lg bg-calm-900/85 backdrop-blur-md border border-calm-700/60 flex items-center justify-between">
+                    <div>
+                      <div class="text-xs font-display font-bold text-white flex items-center gap-1.5">
+                        <i class="fa-solid fa-building text-sage-300"></i> Sriansh Mishra
+                      </div>
+                      <div class="text-[11px] text-calm-300 font-mono">Future Civil & BIM Innovator</div>
+                    </div>
+                    <span class="px-2 py-0.5 rounded text-[10px] font-mono bg-sage-400/20 text-sage-300 border border-sage-400/30">Candidate</span>
+                  </div>
+                </div>
+
+                <!-- Instant Photo Upload / Switch Tool -->
+                <div class="mt-3 flex items-center justify-between bg-calm-900/90 p-2.5 rounded-xl border border-calm-750 text-xs">
+                  <span class="text-calm-300 flex items-center gap-1.5 font-mono text-[11px]">
+                    <i class="fa-solid fa-camera text-sage-300"></i> Update Photo:
+                  </span>
+                  <label class="cursor-pointer px-2.5 py-1 rounded-lg bg-sage-400/20 hover:bg-sage-400/30 text-sage-300 font-semibold border border-sage-400/30 transition text-[11px] flex items-center gap-1">
+                    <i class="fa-solid fa-upload"></i> Browse Image
+                    <input type="file" id="avatar-input" accept="image/*" class="hidden" onchange="previewUserImage(event)">
+                  </label>
+                </div>
+              </div>
+
+              <!-- Quick Specs -->
+              <div class="space-y-2.5 text-xs text-calm-200">
+                <div class="flex justify-between py-1 border-b border-calm-800/70">
+                  <span class="text-calm-300">Discipline</span>
+                  <span class="font-semibold text-right">Civil Infrastructure</span>
+                </div>
+                <div class="flex justify-between py-1 border-b border-calm-800/70">
+                  <span class="text-calm-300">Specialization</span>
+                  <span class="font-semibold text-sage-300 text-right">AI & Machine Learning</span>
+                </div>
+                <div class="flex justify-between py-1 border-b border-calm-800/70">
+                  <span class="text-calm-300">Target Trainee Role</span>
+                  <span class="font-semibold text-right">GET / BIM Engineer Trainee</span>
+                </div>
+                <div class="flex justify-between py-1 border-b border-calm-800/70">
+                  <span class="text-calm-300">Target Companies</span>
+                  <span class="font-semibold text-mist-300 text-right">L&T • Tata Projects • Afcons</span>
+                </div>
+              </div>
+
+              <!-- Direct Contact Snapshot -->
+              <div class="mt-4 pt-4 border-t border-calm-700/50 space-y-2">
+                <div class="flex items-center justify-between bg-calm-900/80 p-2.5 rounded-xl border border-calm-750">
+                  <span class="text-xs truncate font-mono text-calm-200">sriansh8002@gmail.com</span>
+                  <button onclick="copyToClipboard('sriansh8002@gmail.com', 'Email copied!')" class="text-xs text-sage-300 hover:text-sage-200 ml-2 p-1" title="Copy Email">
+                    <i class="fa-regular fa-copy"></i>
+                  </button>
+                </div>
+                <div class="flex items-center justify-between bg-calm-900/80 p-2.5 rounded-xl border border-calm-750">
+                  <span class="text-xs truncate font-mono text-calm-200">+91 7004228062</span>
+                  <button onclick="copyToClipboard('7004228062', 'Phone number copied!')" class="text-xs text-sage-300 hover:text-sage-200 ml-2 p-1" title="Copy Phone">
+                    <i class="fa-regular fa-copy"></i>
+                  </button>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT & ARCHITECTURAL FOUNDATION ================= -->
+    <section id="about" class="py-16 bg-calm-850/35 border-y border-calm-800/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center mb-12">
+          <div class="lg:col-span-8">
+            <span class="text-sage-300 font-mono text-xs uppercase tracking-widest font-semibold block mb-2">01. Academic Profile</span>
+            <h2 class="text-3xl font-display font-bold text-white tracking-tight">Foundational Perspective & Architectural Ambition</h2>
+            <p class="text-calm-300 text-sm sm:text-base mt-2">
+              Combining structural engineering principles and sustainable concrete technologies with automated BIM modeling and computational machine learning algorithms.
+            </p>
+          </div>
+          <!-- Architectural Showcase Vignette -->
+          <div class="lg:col-span-4 rounded-xl overflow-hidden border border-calm-700/60 shadow-lg relative h-36">
+            <img 
+              src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80" 
+              alt="High-Rise Modern Architectural Engineering" 
+              class="w-full h-full object-cover object-center filter saturate-75 contrast-110"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-calm-950/80 via-transparent to-transparent flex items-end p-3">
+              <span class="text-[11px] font-mono text-calm-200 bg-calm-900/80 px-2 py-0.5 rounded border border-calm-700">Modern Facade & BIM Integration</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          
+          <div class="glass-card rounded-2xl p-6">
+            <div class="w-10 h-10 rounded-xl bg-sage-400/10 text-sage-300 flex items-center justify-center text-xl mb-4 border border-sage-400/20">
+              <i class="fa-solid fa-cubes"></i>
+            </div>
+            <h3 class="font-display font-semibold text-white text-lg mb-2">Dual-Focus Paradigm</h3>
+            <p class="text-xs sm:text-sm text-calm-300 leading-relaxed">
+              Pursuing a foundational core in Structural Engineering and Material Mechanics, integrated with modern computational tools including Python, data structures, and machine learning principles.
+            </p>
+          </div>
+
+          <div class="glass-card rounded-2xl p-6">
+            <div class="w-10 h-10 rounded-xl bg-mist-400/10 text-mist-300 flex items-center justify-center text-xl mb-4 border border-mist-400/20">
+              <i class="fa-solid fa-microchip"></i>
+            </div>
+            <h3 class="font-display font-semibold text-white text-lg mb-2">Smart Infrastructure</h3>
+            <p class="text-xs sm:text-sm text-calm-300 leading-relaxed">
+              Dedicated to addressing construction inefficiencies through Building Information Modeling (BIM), IoT sensor integration for structural health monitoring, and smart materials analytics.
+            </p>
+          </div>
+
+          <div class="glass-card rounded-2xl p-6">
+            <div class="w-10 h-10 rounded-xl bg-amber-400/10 text-amber-300 flex items-center justify-center text-xl mb-4 border border-amber-400/20">
+              <i class="fa-solid fa-leaf"></i>
+            </div>
+            <h3 class="font-display font-semibold text-white text-lg mb-2">Sustainability & Impact</h3>
+            <p class="text-xs sm:text-sm text-calm-300 leading-relaxed">
+              Passionate about circular engineering practices, including Waste-to-Energy systems, life-cycle carbon assessment, and moisture-resilient structural masonry design for changing climates.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= CAREER TRAJECTORY & ASPIRATIONS (CORE FOR PROFESSOR'S REPORT) ================= -->
+    <section id="aspirations" class="py-20 relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-14">
+          <div class="max-w-2xl">
+            <span class="text-sage-300 font-mono text-xs uppercase tracking-widest font-semibold block mb-2">02. Strategic Career Roadmap</span>
+            <h2 class="text-3xl sm:text-4xl font-display font-bold text-white tracking-tight">Industry Trajectory & Aspiration Plan</h2>
+            <p class="text-calm-300 text-sm sm:text-base mt-2">
+              Structured 3-phase strategic roadmap formulated for the Career Aspiration Report, targeting tier-1 Indian infrastructure companies and public sector undertakings.
+            </p>
+          </div>
+          
+          <!-- Phase Switcher Tabs -->
+          <div class="mt-6 md:mt-0 flex p-1 bg-calm-850/90 rounded-xl border border-calm-700/60" id="phase-tabs">
+            <button onclick="switchPhase('all')" class="phase-tab-btn active px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-sage-400 text-calm-950 transition">All Phases</button>
+            <button onclick="switchPhase('phase1')" class="phase-tab-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold text-calm-300 hover:text-white transition">Phase 1</button>
+            <button onclick="switchPhase('phase2')" class="phase-tab-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold text-calm-300 hover:text-white transition">Phase 2</button>
+            <button onclick="switchPhase('phase3')" class="phase-tab-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold text-calm-300 hover:text-white transition">Phase 3</button>
+          </div>
+        </div>
+
+        <!-- Trajectory Timeline / Cards -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+          
+          <!-- Phase 1 -->
+          <div class="phase-card phase1 glass-card rounded-2xl p-7 border-l-4 border-l-sage-400 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-2.5 py-1 rounded-md bg-sage-400/15 text-sage-300 font-mono text-xs font-bold uppercase tracking-wider border border-sage-400/25">Phase 01 • Current</span>
+                <span class="text-xs text-calm-300/80 font-mono">Present - Grad</span>
+              </div>
+              <h3 class="font-display font-bold text-xl text-white mb-2">Core Competency & Digital Drafting</h3>
+              <p class="text-xs text-calm-300 mb-5 leading-relaxed">
+                Mastering engineering mechanics, structural mechanics, fluid dynamics, and applied engineering geology, paired with hands-on CAD and Python scripting for engineering analysis.
+              </p>
+              
+              <div class="space-y-3 mb-6">
+                <div class="text-xs font-semibold text-calm-100 uppercase tracking-wider">Milestone Checklist:</div>
+                <ul class="text-xs text-calm-300 space-y-2">
+                  <li class="flex items-start gap-2">
+                    <i class="fa-solid fa-circle-check text-sage-400 mt-0.5"></i>
+                    <span>Rigorous engineering mechanics & AutoCAD 2D/3D workflow mastery</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <i class="fa-solid fa-circle-check text-sage-400 mt-0.5"></i>
+                    <span>Python scripting for parametric civil problem-solving</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <i class="fa-solid fa-circle-check text-sage-400 mt-0.5"></i>
+                    <span>Academic exploration in smart material physics & IoT sensing</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-calm-700/60 text-xs text-calm-300">
+              <span class="font-semibold text-white">Focus:</span> Foundation, CAD Drafting & Academic Excellence
+            </div>
+          </div>
+
+          <!-- Phase 2 (Crucial Trajectory) -->
+          <div class="phase-card phase2 glass-card rounded-2xl p-7 border-l-4 border-l-mist-300 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-2.5 py-1 rounded-md bg-mist-400/15 text-mist-300 font-mono text-xs font-bold uppercase tracking-wider border border-mist-400/25">Phase 02 • Entry</span>
+                <span class="text-xs text-calm-300/80 font-mono">0 - 2 Years</span>
+              </div>
+              <h3 class="font-display font-bold text-xl text-white mb-2">Graduate Engineer Trainee (GET)</h3>
+              <p class="text-xs text-calm-300 mb-5 leading-relaxed">
+                Securing a competitive Graduate Engineer Trainee (GET) or Junior BIM Modeler role across benchmark EPC infrastructure giants in India.
+              </p>
+
+              <!-- Target Companies Box -->
+              <div class="p-3.5 rounded-xl bg-calm-900/90 border border-calm-750 mb-5">
+                <span class="text-[11px] font-mono uppercase text-mist-300 block mb-2 font-semibold">Target Employers:</span>
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2 py-0.5 rounded text-[11px] bg-calm-800 text-white border border-calm-700">Larsen & Toubro (L&T)</span>
+                  <span class="px-2 py-0.5 rounded text-[11px] bg-calm-800 text-white border border-calm-700">Tata Projects</span>
+                  <span class="px-2 py-0.5 rounded text-[11px] bg-calm-800 text-white border border-calm-700">Afcons Infrastructure</span>
+                  <span class="px-2 py-0.5 rounded text-[11px] bg-calm-800 text-white border border-calm-700">Indian Railways (IRCON/RVNL)</span>
+                </div>
+              </div>
+
+              <div class="space-y-3 mb-6">
+                <div class="text-xs font-semibold text-calm-100 uppercase tracking-wider">Core Responsibilities:</div>
+                <ul class="text-xs text-calm-300 space-y-2">
+                  <li class="flex items-start gap-2">
+                    <i class="fa-solid fa-arrow-right text-mist-300 mt-0.5"></i>
+                    <span>On-site execution, quantity estimation, and quality compliance</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <i class="fa-solid fa-arrow-right text-mist-300 mt-0.5"></i>
+                    <span>Assisting BIM coordinators with Revit models & clash detection</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-calm-700/60 text-xs text-calm-300">
+              <span class="font-semibold text-white">Focus:</span> Site Execution, BIM Coordination & QA/QC
+            </div>
+          </div>
+
+          <!-- Phase 3 -->
+          <div class="phase-card phase3 glass-card rounded-2xl p-7 border-l-4 border-l-accent-indigo flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-2.5 py-1 rounded-md bg-accent-indigo/15 text-accent-indigo font-mono text-xs font-bold uppercase tracking-wider border border-accent-indigo/25">Phase 03 • Long-Term</span>
+                <span class="text-xs text-calm-300/80 font-mono">3 - 6 Years</span>
+              </div>
+              <h3 class="font-display font-bold text-xl text-white mb-2">Smart BIM & AI Infrastructure Lead</h3>
+              <p class="text-xs text-calm-300 mb-5 leading-relaxed">
+                Advancing into BIM Management and Computational Infrastructure Engineering, orchestrating AI-enhanced project scheduling, dynamic digital twins, and automated safety audits.
+              </p>
+
+              <div class="space-y-3 mb-6">
+                <div class="text-xs font-semibold text-calm-100 uppercase tracking-wider">Future Specializations:</div>
+                <ul class="text-xs text-calm-300 space-y-2">
+                  <li class="flex items-start gap-2">
+                    <i class="fa-solid fa-cube text-accent-indigo mt-0.5"></i>
+                    <span>BIM Execution Planning (BEP) for megaprojects</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <i class="fa-solid fa-cube text-accent-indigo mt-0.5"></i>
+                    <span>Machine Learning models for predictive structural maintenance</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <i class="fa-solid fa-cube text-accent-indigo mt-0.5"></i>
+                    <span>Carbon-neutral structural optimization</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-calm-700/60 text-xs text-calm-300">
+              <span class="font-semibold text-white">Focus:</span> Digital Twins, Computational Engineering & Leadership
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= SKILLS MATRIX ================= -->
+    <section id="skills" class="py-16 bg-calm-850/35 border-t border-calm-800/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="max-w-3xl mb-12">
+          <span class="text-sage-300 font-mono text-xs uppercase tracking-widest font-semibold block mb-2">03. Technical Capabilities</span>
+          <h2 class="text-3xl font-display font-bold text-white tracking-tight">Core Competencies & Toolchain</h2>
+          <p class="text-calm-300 text-sm sm:text-base mt-2">
+            Skill sets mapped against civil engineering requirements and modern data-driven computational workflows.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          
+          <!-- Category 1: Civil Software -->
+          <div class="glass-card rounded-2xl p-6">
+            <div class="flex items-center space-x-3 mb-5">
+              <div class="w-9 h-9 rounded-xl bg-sage-400/10 text-sage-300 flex items-center justify-center text-lg border border-sage-400/20">
+                <i class="fa-solid fa-compass-drafting"></i>
+              </div>
+              <h3 class="font-display font-bold text-white text-base">Civil & Structural Software</h3>
+            </div>
+            
+            <div class="space-y-4">
+              <div>
+                <div class="flex justify-between text-xs mb-1.5">
+                  <span class="text-calm-200 font-medium">AutoCAD (2D Drafting & Layouts)</span>
+                  <span class="text-sage-300 font-mono">Academic Level</span>
+                </div>
+                <div class="w-full bg-calm-950/80 rounded-full h-1.5 overflow-hidden">
+                  <div class="bg-gradient-to-r from-sage-400 to-mist-300 h-1.5 rounded-full" style="width: 85%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between text-xs mb-1.5">
+                  <span class="text-calm-200 font-medium">Autodesk Revit & BIM Workflows</span>
+                  <span class="text-sage-300 font-mono">Foundational</span>
+                </div>
+                <div class="w-full bg-calm-950/80 rounded-full h-1.5 overflow-hidden">
+                  <div class="bg-gradient-to-r from-sage-400 to-mist-300 h-1.5 rounded-full" style="width: 75%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between text-xs mb-1.5">
+                  <span class="text-calm-200 font-medium">Structural Plan Reading & Detailing</span>
+                  <span class="text-sage-300 font-mono">Intermediate</span>
+                </div>
+                <div class="w-full bg-calm-950/80 rounded-full h-1.5 overflow-hidden">
+                  <div class="bg-gradient-to-r from-sage-400 to-mist-300 h-1.5 rounded-full" style="width: 80%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between text-xs mb-1.5">
+                  <span class="text-calm-200 font-medium">Quantity Estimation & BOQ Concept</span>
+                  <span class="text-sage-300 font-mono">Foundational</span>
+                </div>
+                <div class="w-full bg-calm-950/80 rounded-full h-1.5 overflow-hidden">
+                  <div class="bg-gradient-to-r from-sage-400 to-mist-300 h-1.5 rounded-full" style="width: 70%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 2: AI & Computational -->
+          <div class="glass-card rounded-2xl p-6">
+            <div class="flex items-center space-x-3 mb-5">
+              <div class="w-9 h-9 rounded-xl bg-mist-400/10 text-mist-300 flex items-center justify-center text-lg border border-mist-400/20">
+                <i class="fa-solid fa-code"></i>
+              </div>
+              <h3 class="font-display font-bold text-white text-base">Computational & AI/ML</h3>
+            </div>
+
+            <div class="space-y-4">
+              <div>
+                <div class="flex justify-between text-xs mb-1.5">
+                  <span class="text-calm-200 font-medium">Python for Engineering Analytics</span>
+                  <span class="text-mist-300 font-mono">Proficient</span>
+                </div>
+                <div class="w-full bg-calm-950/80 rounded-full h-1.5 overflow-hidden">
+                  <div class="bg-gradient-to-r from-mist-400 to-accent-cyan h-1.5 rounded-full" style="width: 85%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between text-xs mb-1.5">
+                  <span class="text-calm-200 font-medium">Data Structures & Logic Building</span>
+                  <span class="text-mist-300 font-mono">Core Coursework</span>
+                </div>
+                <div class="w-full bg-calm-950/80 rounded-full h-1.5 overflow-hidden">
+                  <div class="bg-gradient-to-r from-mist-400 to-accent-cyan h-1.5 rounded-full" style="width: 78%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between text-xs mb-1.5">
+                  <span class="text-calm-200 font-medium">Machine Learning Foundations</span>
+                  <span class="text-mist-300 font-mono">In Progress</span>
+                </div>
+                <div class="w-full bg-calm-950/80 rounded-full h-1.5 overflow-hidden">
+                  <div class="bg-gradient-to-r from-mist-400 to-accent-cyan h-1.5 rounded-full" style="width: 72%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between text-xs mb-1.5">
+                  <span class="text-calm-200 font-medium">Sensor Data & IoT Analytics</span>
+                  <span class="text-mist-300 font-mono">Academic Research</span>
+                </div>
+                <div class="w-full bg-calm-950/80 rounded-full h-1.5 overflow-hidden">
+                  <div class="bg-gradient-to-r from-mist-400 to-accent-cyan h-1.5 rounded-full" style="width: 75%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 3: Civil Domain & Field Studies -->
+          <div class="glass-card rounded-2xl p-6">
+            <div class="flex items-center space-x-3 mb-5">
+              <div class="w-9 h-9 rounded-xl bg-amber-400/10 text-amber-300 flex items-center justify-center text-lg border border-amber-400/20">
+                <i class="fa-solid fa-helmet-safety"></i>
+              </div>
+              <h3 class="font-display font-bold text-white text-base">Civil Engineering Core</h3>
+            </div>
+
+            <div class="space-y-4">
+              <div>
+                <div class="flex justify-between text-xs mb-1.5">
+                  <span class="text-calm-200 font-medium">Engineering & Structural Mechanics</span>
+                  <span class="text-amber-300 font-mono">Strong Core</span>
+                </div>
+                <div class="w-full bg-calm-950/80 rounded-full h-1.5 overflow-hidden">
+                  <div class="bg-amber-400/90 h-1.5 rounded-full" style="width: 88%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between text-xs mb-1.5">
+                  <span class="text-calm-200 font-medium">Applied Geology & Soil Mechanics</span>
+                  <span class="text-amber-300 font-mono">Academic Grade A</span>
+                </div>
+                <div class="w-full bg-calm-950/80 rounded-full h-1.5 overflow-hidden">
+                  <div class="bg-amber-400/90 h-1.5 rounded-full" style="width: 82%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between text-xs mb-1.5">
+                  <span class="text-calm-200 font-medium">Environmental Studies & Impact</span>
+                  <span class="text-amber-300 font-mono">Project Verified</span>
+                </div>
+                <div class="w-full bg-calm-950/80 rounded-full h-1.5 overflow-hidden">
+                  <div class="bg-amber-400/90 h-1.5 rounded-full" style="width: 90%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between text-xs mb-1.5">
+                  <span class="text-calm-200 font-medium">Technical Reporting & Documentation</span>
+                  <span class="text-amber-300 font-mono">High Precision</span>
+                </div>
+                <div class="w-full bg-calm-950/80 rounded-full h-1.5 overflow-hidden">
+                  <div class="bg-amber-400/90 h-1.5 rounded-full" style="width: 92%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= FEATURED ACADEMIC & RESEARCH PROJECTS ================= -->
+    <section id="projects" class="py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+          <div>
+            <span class="text-sage-300 font-mono text-xs uppercase tracking-widest font-semibold block mb-2">04. Academic Showcase</span>
+            <h2 class="text-3xl font-display font-bold text-white tracking-tight">Academic & Investigative Projects</h2>
+            <p class="text-calm-300 text-sm sm:text-base mt-2 max-w-2xl">
+              Research initiatives, environmental case studies, and engineering problem-solving completed during undergraduate coursework.
+            </p>
+          </div>
+          <div class="mt-4 md:mt-0">
+            <span class="text-xs font-mono text-calm-300 bg-calm-800/80 px-3.5 py-1.5 rounded-xl border border-calm-700">
+              <i class="fa-solid fa-flask mr-1.5 text-sage-300"></i> Coursework & Investigative Reports
+            </span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-7">
+          
+          <!-- Project 1: Waste to Energy -->
+          <div class="glass-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-3 py-1 rounded-full text-xs font-mono bg-sage-400/15 text-sage-300 border border-sage-400/25">Environmental Engineering</span>
+                <span class="text-xs text-calm-300/80 font-mono">Comprehensive Study</span>
+              </div>
+              <h3 class="font-display font-bold text-xl text-white mb-2.5">
+                Waste to Energy: Turning Garbage into Power
+              </h3>
+              <p class="text-xs sm:text-sm text-calm-300 leading-relaxed mb-4">
+                Investigated thermal and biochemical methodologies for converting municipal solid waste into electrical energy. Authored a thorough technical report covering mass-burn incineration, anaerobic digestion, and emissions scrubbers while coordinating a digital advocacy campaign on municipal waste minimization.
+              </p>
+              
+              <div class="p-3 rounded-xl bg-calm-900/80 border border-calm-750 text-xs text-calm-200 mb-5 space-y-1">
+                <div class="font-semibold text-white">Key Takeaways & Contributions:</div>
+                <div class="text-calm-300">• Analyzed energy conversion yields across typical Indian urban waste fractions.</div>
+                <div class="text-calm-300">• Formulated environmental compliance matrices under municipal solid waste norms.</div>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-calm-700/60 flex flex-wrap gap-2 text-[11px] font-mono">
+              <span class="px-2.5 py-1 rounded-lg bg-calm-800 text-calm-200 border border-calm-700">Environmental Studies</span>
+              <span class="px-2.5 py-1 rounded-lg bg-calm-800 text-calm-200 border border-calm-700">Waste Recovery</span>
+              <span class="px-2.5 py-1 rounded-lg bg-calm-800 text-calm-200 border border-calm-700">Life-Cycle Analysis</span>
+            </div>
+          </div>
+
+          <!-- Project 2: IoT in Civil Infrastructure -->
+          <div class="glass-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-3 py-1 rounded-full text-xs font-mono bg-mist-400/15 text-mist-300 border border-mist-400/25">Smart Infrastructure</span>
+                <span class="text-xs text-calm-300/80 font-mono">Research Study</span>
+              </div>
+              <h3 class="font-display font-bold text-xl text-white mb-2.5">
+                IoT & Sensor Analytics in Civil Infrastructure
+              </h3>
+              <p class="text-xs sm:text-sm text-calm-300 leading-relaxed mb-4">
+                Evaluated sensor deployment schemes (piezoelectric strain gauges, moisture probes, and accelerometers) for real-time structural health monitoring (SHM). Modeled telemetry pipeline architectures to capture deflection and thermal fatigue in reinforced concrete structures before visible micro-cracking occurs.
+              </p>
+
+              <div class="p-3 rounded-xl bg-calm-900/80 border border-calm-750 text-xs text-calm-200 mb-5 space-y-1">
+                <div class="font-semibold text-white">Key Takeaways & Contributions:</div>
+                <div class="text-calm-300">• Outlined predictive maintenance thresholds for RCC bridge deck inspection.</div>
+                <div class="text-calm-300">• Bridged sensor data aggregation with automated threshold breach alerts.</div>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-calm-700/60 flex flex-wrap gap-2 text-[11px] font-mono">
+              <span class="px-2.5 py-1 rounded-lg bg-calm-800 text-calm-200 border border-calm-700">IoT Sensors</span>
+              <span class="px-2.5 py-1 rounded-lg bg-calm-800 text-calm-200 border border-calm-700">Structural Health</span>
+              <span class="px-2.5 py-1 rounded-lg bg-calm-800 text-calm-200 border border-calm-700">Data Analytics</span>
+            </div>
+          </div>
+
+          <!-- Project 3: Capillary Moisture Dynamics -->
+          <div class="glass-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-3 py-1 rounded-full text-xs font-mono bg-amber-400/15 text-amber-300 border border-amber-400/25">Materials & Physics</span>
+                <span class="text-xs text-calm-300/80 font-mono">Laboratory Analysis</span>
+              </div>
+              <h3 class="font-display font-bold text-xl text-white mb-2.5">
+                Capillary Moisture Dynamics in Porous Masonry
+              </h3>
+              <p class="text-xs sm:text-sm text-calm-300 leading-relaxed mb-4">
+                Conducted theoretical and empirical evaluations of moisture ingress and efflorescence degradation across standard burnt-clay bricks and mortar interfaces. Assessed hydro-active barrier coatings to prevent structural dampness and sub-surface chemical weathering in tropical foundation zones.
+              </p>
+
+              <div class="p-3 rounded-xl bg-calm-900/80 border border-calm-750 text-xs text-calm-200 mb-5 space-y-1">
+                <div class="font-semibold text-white">Key Takeaways & Contributions:</div>
+                <div class="text-calm-300">• Quantified capillary absorption coefficients across varying brick porosities.</div>
+                <div class="text-calm-300">• Developed dampness remediation strategies for residential plinths.</div>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-calm-700/60 flex flex-wrap gap-2 text-[11px] font-mono">
+              <span class="px-2.5 py-1 rounded-lg bg-calm-800 text-calm-200 border border-calm-700">Building Materials</span>
+              <span class="px-2.5 py-1 rounded-lg bg-calm-800 text-calm-200 border border-calm-700">Applied Mechanics</span>
+              <span class="px-2.5 py-1 rounded-lg bg-calm-800 text-calm-200 border border-calm-700">Masonry Durability</span>
+            </div>
+          </div>
+
+          <!-- Project 4: Smart India Hackathon Ideation Track -->
+          <div class="glass-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-3 py-1 rounded-full text-xs font-mono bg-accent-indigo/15 text-accent-indigo border border-accent-indigo/25">Competitive Engineering</span>
+                <span class="text-xs text-calm-300/80 font-mono">Hackathon Track</span>
+              </div>
+              <h3 class="font-display font-bold text-xl text-white mb-2.5">
+                Smart India Hackathon: Engineering Logistics Problem Statement
+              </h3>
+              <p class="text-xs sm:text-sm text-calm-300 leading-relaxed mb-4">
+                Collaborated within a multidisciplinary collegiate team targeting civil infrastructure bottlenecks. Designed an algorithmic concept to optimize bulk material delivery schedules, batching plant transit delays, and concrete setting risk mitigation in urban infrastructure projects.
+              </p>
+
+              <div class="p-3 rounded-xl bg-calm-900/80 border border-calm-750 text-xs text-calm-200 mb-5 space-y-1">
+                <div class="font-semibold text-white">Key Takeaways & Contributions:</div>
+                <div class="text-calm-300">• Synthesized site constraint modeling with algorithmic route scheduling.</div>
+                <div class="text-calm-300">• Gained high-tempo collaborative problem framing & pitch experience.</div>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-calm-700/60 flex flex-wrap gap-2 text-[11px] font-mono">
+              <span class="px-2.5 py-1 rounded-lg bg-calm-800 text-calm-200 border border-calm-700">Hackathon</span>
+              <span class="px-2.5 py-1 rounded-lg bg-calm-800 text-calm-200 border border-calm-700">Logistics Modeling</span>
+              <span class="px-2.5 py-1 rounded-lg bg-calm-800 text-calm-200 border border-calm-700">Team Leadership</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= FUTURE GOALS & UPCOMING CERTIFICATIONS ================= -->
+    <section id="roadmap" class="py-16 bg-calm-850/35 border-y border-calm-800/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="max-w-3xl mb-12">
+          <span class="text-sage-300 font-mono text-xs uppercase tracking-widest font-semibold block mb-2">05. Continuous Learning</span>
+          <h2 class="text-3xl font-display font-bold text-white tracking-tight">Credentials & Certification Roadmap</h2>
+          <p class="text-calm-300 text-sm sm:text-base mt-2">
+            Targeted industry certifications and developmental milestones actively scheduled during the academic cycle.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          
+          <!-- Card 1 -->
+          <div class="p-5 rounded-xl bg-calm-900/80 border border-calm-750 hover:border-sage-400/40 transition">
+            <div class="flex items-center justify-between mb-3">
+              <div class="w-8 h-8 rounded-lg bg-sage-400/10 text-sage-300 flex items-center justify-center text-sm border border-sage-400/20">
+                <i class="fa-solid fa-layer-group"></i>
+              </div>
+              <span class="px-2 py-0.5 rounded text-[10px] font-mono font-semibold bg-sage-400/10 text-sage-300 border border-sage-400/25">Target: Q3 2027</span>
+            </div>
+            <h4 class="font-display font-semibold text-white text-base mb-1">Autodesk Revit Architecture & Structure</h4>
+            <p class="text-xs text-calm-300 mb-3">Certified Professional Pathway for advanced parametric building models.</p>
+            <div class="text-[11px] font-mono text-sage-300 flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-sage-400 animate-ping"></span> Coursework Active
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="p-5 rounded-xl bg-calm-900/80 border border-calm-750 hover:border-mist-400/40 transition">
+            <div class="flex items-center justify-between mb-3">
+              <div class="w-8 h-8 rounded-lg bg-mist-400/10 text-mist-300 flex items-center justify-center text-sm border border-mist-400/20">
+                <i class="fa-solid fa-diagram-project"></i>
+              </div>
+              <span class="px-2 py-0.5 rounded text-[10px] font-mono font-semibold bg-mist-400/10 text-mist-300 border border-mist-400/25">Target: Q4 2027</span>
+            </div>
+            <h4 class="font-display font-semibold text-white text-base mb-1">BIM Execution Planning (ISO 19650)</h4>
+            <p class="text-xs text-calm-300 mb-3">Standardized collaborative management protocols for digital asset lifecycles.</p>
+            <div class="text-[11px] font-mono text-mist-300 flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-mist-400"></span> Curriculum Scheduled
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="p-5 rounded-xl bg-calm-900/80 border border-calm-750 hover:border-amber-400/40 transition">
+            <div class="flex items-center justify-between mb-3">
+              <div class="w-8 h-8 rounded-lg bg-amber-400/10 text-amber-300 flex items-center justify-center text-sm border border-amber-400/20">
+                <i class="fa-brands fa-python"></i>
+              </div>
+              <span class="px-2 py-0.5 rounded text-[10px] font-mono font-semibold bg-amber-400/10 text-amber-300 border border-amber-400/25">Target: Q1 2028</span>
+            </div>
+            <h4 class="font-display font-semibold text-white text-base mb-1">AI & Machine Learning for Civil Engineers</h4>
+            <p class="text-xs text-calm-300 mb-3">Applying neural networks and regression models to concrete degradation prediction.</p>
+            <div class="text-[11px] font-mono text-amber-300 flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span> Self-Paced Prep
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="p-5 rounded-xl bg-calm-900/80 border border-calm-750 hover:border-accent-indigo/40 transition">
+            <div class="flex items-center justify-between mb-3">
+              <div class="w-8 h-8 rounded-lg bg-accent-indigo/10 text-accent-indigo flex items-center justify-center text-sm border border-accent-indigo/20">
+                <i class="fa-solid fa-medal"></i>
+              </div>
+              <span class="px-2 py-0.5 rounded text-[10px] font-mono font-semibold bg-accent-indigo/10 text-accent-indigo border border-accent-indigo/25">Target: 2028</span>
+            </div>
+            <h4 class="font-display font-semibold text-white text-base mb-1">GATE & Technical Entrance Preparation</h4>
+            <p class="text-xs text-calm-300 mb-3">Foundational syllabus alignment targeting Indian Railways & PSU recruitment.</p>
+            <div class="text-[11px] font-mono text-accent-indigo flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-accent-indigo"></span> Ongoing Revision
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= CONTACT & GET IN TOUCH ================= -->
+    <section id="contact" class="py-20 relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          
+          <div class="lg:col-span-6 space-y-6">
+            <span class="text-sage-300 font-mono text-xs uppercase tracking-widest font-semibold block">06. Connect & Inquire</span>
+            <h2 class="text-3xl sm:text-4xl font-display font-bold text-white tracking-tight">Let's Connect for Opportunities & Trainee Roles</h2>
+            <p class="text-calm-300 text-sm sm:text-base leading-relaxed">
+              I welcome discussions on Graduate Engineer Trainee (GET) programs, BIM modeling internships, technical mentorship, and academic collaborations. Feel free to connect directly via email or phone.
+            </p>
+
+            <div class="space-y-4 pt-2">
+              
+              <!-- Direct Email Card -->
+              <div class="flex items-center justify-between p-4 rounded-xl bg-calm-850/90 border border-calm-750 hover:border-sage-400/50 transition">
+                <div class="flex items-center space-x-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-sage-400/10 text-sage-300 flex items-center justify-center text-lg border border-sage-400/20">
+                    <i class="fa-solid fa-envelope"></i>
+                  </div>
+                  <div>
+                    <div class="text-xs text-calm-300/80 font-mono">Primary Email</div>
+                    <a href="mailto:sriansh8002@gmail.com" class="text-sm font-mono text-white hover:text-sage-300 font-semibold transition">sriansh8002@gmail.com</a>
+                  </div>
+                </div>
+                <button onclick="copyToClipboard('sriansh8002@gmail.com', 'Email copied!')" class="px-3 py-1.5 rounded-lg bg-calm-800 text-calm-200 hover:text-white text-xs border border-calm-700 transition" title="Copy Email">
+                  <i class="fa-regular fa-copy mr-1"></i> Copy
+                </button>
+              </div>
+
+              <!-- Direct Phone Card -->
+              <div class="flex items-center justify-between p-4 rounded-xl bg-calm-850/90 border border-calm-750 hover:border-mist-400/50 transition">
+                <div class="flex items-center space-x-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-mist-400/10 text-mist-300 flex items-center justify-center text-lg border border-mist-400/20">
+                    <i class="fa-solid fa-phone"></i>
+                  </div>
+                  <div>
+                    <div class="text-xs text-calm-300/80 font-mono">Direct Phone</div>
+                    <a href="tel:+917004228062" class="text-sm font-mono text-white hover:text-mist-300 font-semibold transition">+91 7004228062</a>
+                  </div>
+                </div>
+                <button onclick="copyToClipboard('+917004228062', 'Phone number copied!')" class="px-3 py-1.5 rounded-lg bg-calm-800 text-calm-200 hover:text-white text-xs border border-calm-700 transition" title="Copy Phone">
+                  <i class="fa-regular fa-copy mr-1"></i> Copy
+                </button>
+              </div>
+
+              <!-- Location Card -->
+              <div class="flex items-center p-4 rounded-xl bg-calm-850/90 border border-calm-750">
+                <div class="w-10 h-10 rounded-xl bg-amber-400/10 text-amber-300 flex items-center justify-center text-lg mr-3.5 border border-amber-400/20">
+                  <i class="fa-solid fa-map-pin"></i>
+                </div>
+                <div>
+                  <div class="text-xs text-calm-300/80 font-mono">Base Location</div>
+                  <div class="text-sm text-white font-medium">Tatanagar, Jharkhand, India (Open to Pan-India Relocation)</div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Contact Form (Interactive Mock with Client-Side Feedback) -->
+          <div class="lg:col-span-6">
+            <div class="glass-card rounded-2xl p-6 sm:p-8 border border-calm-700/80">
+              <h3 class="font-display font-bold text-white text-xl mb-1">Send a Direct Inquiry</h3>
+              <p class="text-xs text-calm-300 mb-6">Leave a message regarding training, recommendations, or project evaluations.</p>
+
+              <form id="contact-form" class="space-y-4">
+                <div>
+                  <label for="name" class="block text-xs font-semibold text-calm-200 uppercase tracking-wider mb-1.5">Your Name / Title</label>
+                  <input type="text" id="name" required placeholder="e.g., Prof. Kumar / HR L&T" class="w-full px-4 py-2.5 rounded-xl bg-calm-950/70 border border-calm-700 text-white placeholder-calm-300/40 text-sm focus:outline-none focus:border-sage-400 transition">
+                </div>
+
+                <div>
+                  <label for="email" class="block text-xs font-semibold text-calm-200 uppercase tracking-wider mb-1.5">Your Email</label>
+                  <input type="email" id="email" required placeholder="you@organization.com" class="w-full px-4 py-2.5 rounded-xl bg-calm-950/70 border border-calm-700 text-white placeholder-calm-300/40 text-sm focus:outline-none focus:border-sage-400 transition">
+                </div>
+
+                <div>
+                  <label for="message" class="block text-xs font-semibold text-calm-200 uppercase tracking-wider mb-1.5">Message / Evaluation Feedback</label>
+                  <textarea id="message" rows="4" required placeholder="Write your message or project note here..." class="w-full px-4 py-2.5 rounded-xl bg-calm-950/70 border border-calm-700 text-white placeholder-calm-300/40 text-sm focus:outline-none focus:border-sage-400 transition"></textarea>
+                </div>
+
+                <button type="submit" class="w-full py-3 rounded-xl bg-gradient-to-r from-sage-400 to-mist-400 hover:from-sage-300 hover:to-mist-300 text-calm-950 font-bold text-sm tracking-wide transition shadow-lg shadow-sage-500/15 flex items-center justify-center gap-2">
+                  <i class="fa-solid fa-paper-plane"></i> Send Message
+                </button>
+              </form>
+
+              <!-- In-page Feedback Alert -->
+              <div id="form-alert" class="hidden mt-4 p-3 rounded-xl text-xs font-medium text-center"></div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-calm-950 border-t border-calm-800 text-calm-300 text-xs py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>
+        <p class="font-medium text-calm-200">© <span id="year">2027</span> Sriansh Mishra. All Rights Reserved.</p>
+        <p class="text-[11px] text-calm-300/80">Prepared for B.Tech Civil Engineering Career Aspiration Report</p>
+      </div>
+
+      <div class="flex items-center space-x-4">
+        <a href="mailto:sriansh8002@gmail.com" class="hover:text-sage-300 transition" title="Email"><i class="fa-solid fa-envelope text-base"></i></a>
+        <a href="tel:+917004228062" class="hover:text-sage-300 transition" title="Phone"><i class="fa-solid fa-phone text-base"></i></a>
+        <a href="#hero" class="hover:text-sage-300 transition flex items-center gap-1 font-mono text-[11px]">
+          Back to Top <i class="fa-solid fa-arrow-up ml-0.5"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast notification component for clipboard -->
+  <div id="toast" class="fixed bottom-6 right-6 z-50 transform translate-y-20 opacity-0 transition-all duration-300 bg-calm-850 text-white border border-sage-400/40 px-4 py-2.5 rounded-xl text-xs font-medium shadow-2xl flex items-center gap-2 pointer-events-none">
+    <i class="fa-solid fa-check-circle text-sage-300"></i>
+    <span id="toast-text">Copied to clipboard</span>
+  </div>
+
+  <!-- Interactive JavaScript logic -->
+  <script>
+    // Live Image Switcher (allows instant upload or preview directly from file)
+    function previewUserImage(event) {
+      const file = event.target.files[0];
+      if (file) {
+        const reader = new FileReader();
+        reader.onload = function(e) {
+          const avatarImages = document.querySelectorAll('.user-avatar-img');
+          avatarImages.forEach(img => {
+            img.src = e.target.result;
+          });
+          showToast('Profile image updated successfully!');
+        };
+        reader.readAsDataURL(file);
+      }
+    }
+
+    // Set dynamic current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile navigation toggle
+    const toggleBtn = document.getElementById('mobile-toggle-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+
+    toggleBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    // Clipboard copy with toast notification
+    function copyToClipboard(text, message) {
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(text).then(() => {
+          showToast(message || 'Copied to clipboard');
+        }).catch(() => {
+          fallbackCopy(text, message);
+        });
+      } else {
+        fallbackCopy(text, message);
+      }
+    }
+
+    function fallbackCopy(text, message) {
+      const tempInput = document.createElement('input');
+      tempInput.value = text;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempInput);
+      showToast(message || 'Copied to clipboard');
+    }
+
+    function showToast(text) {
+      const toast = document.getElementById('toast');
+      const toastText = document.getElementById('toast-text');
+      toastText.textContent = text;
+      toast.classList.remove('translate-y-20', 'opacity-0');
+      toast.classList.add('translate-y-0', 'opacity-100');
+
+      setTimeout(() => {
+        toast.classList.remove('translate-y-0', 'opacity-100');
+        toast.classList.add('translate-y-20', 'opacity-0');
+      }, 2500);
+    }
+
+    // Interactive Phase Filtering on Career Roadmap
+    function switchPhase(phaseKey) {
+      const cards = document.querySelectorAll('.phase-card');
+      const tabs = document.querySelectorAll('.phase-tab-btn');
+
+      tabs.forEach(tab => {
+        tab.classList.remove('bg-sage-400', 'text-calm-950', 'active');
+        tab.classList.add('text-calm-300');
+      });
+
+      // Highlight clicked tab
+      event.target.classList.add('bg-sage-400', 'text-calm-950', 'active');
+      event.target.classList.remove('text-calm-300');
+
+      cards.forEach(card => {
+        if (phaseKey === 'all') {
+          card.classList.remove('hidden');
+        } else {
+          if (card.classList.contains(phaseKey)) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        }
+      });
+    }
+
+    // Contact form submission with instant feedback
+    const contactForm = document.getElementById('contact-form');
+    const formAlert = document.getElementById('form-alert');
+
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+      const message = document.getElementById('message').value;
+
+      formAlert.classList.remove('hidden', 'bg-red-500/20', 'text-red-400');
+      formAlert.classList.add('bg-sage-400/15', 'text-sage-300', 'border', 'border-sage-400/30');
+      formAlert.innerHTML = `Thank you, <strong>${name}</strong>! Your inquiry draft is confirmed. Opening your mail app...`;
+
+      setTimeout(() => {
+        const subject = encodeURIComponent(`Career Inquiry / Portfolio Feedback from ${name}`);
+        const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`);
+        window.location.href = `mailto:sriansh8002@gmail.com?subject=${subject}&body=${body}`;
+      }, 900);
+    });
+  </script>
+</body>
+</html>
